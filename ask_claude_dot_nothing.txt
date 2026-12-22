@@ -265,7 +265,7 @@ bash: alias: %H:%M:%S) - END TURN - $(whoami) - Last command: $?" >> /sdcard/gem
  zane_profile.json
 '~'
 ~ $ ~/saas tree
-bash: /data/data/com.termux/files/home/saas: Is a directory
+bash: ~/saas: Is a directory
 ~ $ cd ~/saas
 ~/saas $ tree
 .
